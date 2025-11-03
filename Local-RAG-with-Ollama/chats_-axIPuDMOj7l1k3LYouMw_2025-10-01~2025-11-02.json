@@ -1,0 +1,1139 @@
+{
+ "chatbotId": "-axIPuDMOj7l1k3LYouMw",
+ "chatbotName": "Sky Transport Solutions Agent",
+ "startDateStr": "2025-10-01",
+ "endDateStr": "2025-11-02",
+ "conversations": [
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-11-02T21:17:40.019565+00:00",
+   "form_submission": null,
+   "id": "03edb5b9-f0e5-4d67-b6e6-53b09f111d22",
+   "messages": [
+    {
+     "createdAt": "2025-11-02T21:17:32.298Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "1b7d3a44-b09c-4dc1-b210-faa8b35d2eb0",
+     "createdAt": "2025-11-02T21:17:32.298Z",
+     "role": "user",
+     "content": "soi entity number for my company"
+    },
+    {
+     "id": "35e82ea6-9674-430c-9c07-5127589c256c",
+     "stepId": "b86575a1-9a16-4e99-9aee-7daa50b1b8bb",
+     "createdAt": "2025-11-02T21:17:39.360Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.6015625,
+     "content": "Thanks for reaching out! Do you mean you’re looking for the “Entity Number” (sometimes called File Number or Registration Number) that appears on your company’s Statement of Information with the Secretary of State?\n\nIf so, I can point you in the right direction and help you get it pulled. Please share:\n- Your company’s legal name\n- State of registration (e.g., California)\n- Entity type (LLC, Corporation, etc.)\n- Any DBA names, if applicable\n\nIf you’d prefer we handle this for you and ensure your SOI is current, we offer full Statement of Information support. You can get started here: https://skytransportsolutions.com/soi-filing.html. Happy to assist either way!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/business-formation.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/soi-filing.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ein-application.html"
+      },
+      {
+       "type": "link",
+       "name": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/corp-llc-filing.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/f2553-filing.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.6015625,
+   "source": "Widget or Iframe",
+   "anonymous_id": "aca12747-e986-422d-9326-a696107f65b4",
+   "user_id": null,
+   "last_message_at": "2025-11-02T21:17:40.019565+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Assistance with Company Entity Number Retrieval",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-31T18:30:40.575579+00:00",
+   "form_submission": null,
+   "id": "d9766b38-1e8d-4dec-89f5-99f5923831eb",
+   "messages": [
+    {
+     "createdAt": "2025-10-31T18:30:08.735Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "629ba273-fd1c-4dc1-93bc-e48d7d32d979",
+     "createdAt": "2025-10-31T18:30:08.735Z",
+     "role": "user",
+     "content": "tell me about DOT & MC Registration"
+    },
+    {
+     "id": "1b1dc305-15b5-47ff-818e-0be891eb7c72",
+     "stepId": "5e69254b-8516-4853-b98c-be49fdd6aa7a",
+     "createdAt": "2025-10-31T18:30:39.931Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.9375,
+     "content": "Absolutely! Here’s a clear overview of DOT and MC Registration and how Sky Transport Solutions can help:\n\nWhat is a USDOT Number?\n- The USDOT Number is issued by the Federal Motor Carrier Safety Administration (FMCSA) to identify and monitor a company’s safety and compliance record.\n- You generally need a USDOT Number if you:\n  - Operate a vehicle with GVWR/GCWR over 10,000 lbs in interstate commerce\n  - Transport 9+ passengers (including driver) for compensation\n  - Transport hazardous materials requiring placards\n- Many states also require a USDOT Number for intrastate carriers that meet similar criteria.\n\nWhat is MC Authority (Operating Authority)?\n- An MC Number (Operating Authority) is authorization from FMCSA that allows you to operate for-hire across state lines, carry federally regulated commodities or passengers for compensation, or act as a broker.\n- Most for-hire interstate carriers need both a USDOT Number and MC Authority. The authority type also dictates required insurance and process agent (BOC-3) filings.\n\nKey compliance notes from official sources:\n- Before interstate operations begin, carriers must register with FMCSA and receive a USDOT Number; for-hire carriers must also obtain operating authority per 49 CFR Part 365 and 49 CFR 390. This comes from the FMCSA regulations and guidance. Official FMCSA info:\n  - FMCSA Registration overview: https://www.fmcsa.dot.gov/registration\n  - Operating Authority (MC) overview: https://www.fmcsa.dot.gov/registration/operating-authority\n  - Unified Registration System (URS): https://www.fmcsa.dot.gov/urs\n- FMCSA requires a biennial update (MCS-150). Not filing can deactivate your USDOT Number and incur civil penalties. Official details: https://www.fmcsa.dot.gov/registration/updating-your-registration\n\nHow Sky Transport Solutions helps\n- DOT/MC Registration: We handle the complete application process to get your USDOT and MC Numbers issued correctly and quickly, including required filings like BOC-3 and guidance on insurance requirements. Learn more: https://skytransportsolutions.com/dot-mc-registration.html\n- Biennial Update (MCS-150): We file your mandatory updates to keep you active and compliant. Learn more: https://skytransportsolutions.com/mcs-150-filing.html\n- Ongoing compliance support: New entrant audit prep, driver qualification files, safety, hazmat, and more. https://skytransportsolutions.com/compliance-support.html\n\nNot sure which numbers you need?\nWe’ll review your operation (cargo type, for-hire vs. private, where you run, vehicle weights, passenger count) and confirm exactly what applies to you. Share your last 12 months’ miles and number of vehicles over 10,000 lbs GVWR here: https://skytransportsolutions.com/dot-mc-registration.html#quote-modal\n\nWould you like me to connect you with our team to get your DOT/MC set up now, or review your specific operation to confirm requirements? We’re happy to help!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      }
+     ]
+    },
+    {
+     "id": "94ed3b19-6d40-4172-920c-9f02ed8e2792",
+     "createdAt": "2025-10-31T18:35:12.073Z",
+     "role": "user",
+     "content": "what additional info can you give me?"
+    },
+    {
+     "id": "25ca4c1d-5fbb-4eca-854b-905706c85e71",
+     "stepId": "1f5c086d-5c24-40cc-9a82-070069df78a6",
+     "createdAt": "2025-10-31T18:35:34.271Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.92578125,
+     "content": "Happy to share more detail. Here are key points that often clarify DOT and MC registration and compliance:\n\n- Who needs USDOT vs. MC:\n  - USDOT applies broadly to interstate carriers over 10,000 lbs GVWR/GCWR, passenger carriers, and hazmat placard loads. Many states require it for intrastate, too.\n  - MC Authority applies to for-hire interstate carriers moving regulated commodities or passengers, and to brokers/freight forwarders. Private carriers that only haul their own goods typically don’t need MC.\n\n- Insurance and BOC-3 basics:\n  - For-hire carriers with MC Authority must maintain specific liability limits based on commodity and vehicle, and designate a process agent (BOC-3) for service of process. These are FMCSA requirements tied to activating operating authority.\n  - Brokers and freight forwarders have separate financial responsibility requirements.\n  - This comes from official FMCSA rules. See FMCSA Operating Authority page (official source): https://www.fmcsa.dot.gov/registration/operating-authority and 49 CFR Part 387 overview: https://www.fmcsa.dot.gov/regulations/title49/part/387\n\n- Biennial update timing:\n  - FMCSA requires every entity to update registration info at least every 24 months. The month is set by the last digit of your USDOT, and odd/even year is set by the next-to-last digit. Not filing can deactivate your USDOT and lead to penalties. This is from an official FMCSA source: https://www.fmcsa.dot.gov/registration/updating-your-registration\n\n- New entrant program:\n  - New interstate carriers go through an 18-month New Entrant Safety Assurance Program and must pass a safety audit. This is an official FMCSA requirement: https://www.fmcsa.dot.gov/regulations/new-entrant-safety-assurance-program\n\n- Intrastate nuances:\n  - Some states require a USDOT number for intrastate operations and may have their own permits or numbers (e.g., CA#, TX DOT). If you operate only within one state, we’ll verify the state-specific rules for your weight class and operation.\n\n- Common triggers that change what you need:\n  - Switching from private to for-hire work.\n  - Crossing state lines.\n  - Adding hazmat placard quantities or passengers.\n  - Upgrading to vehicles over 10,000 lbs GVWR or CDL-class vehicles.\n  - Expanding into brokerage.\n\n- How Sky Transport Solutions can help you avoid pitfalls:\n  - Determine exactly which credentials apply to your operation.\n  - Prepare and file all required federal registrations and linked items (e.g., BOC-3 and appropriate insurance filings for MC).\n  - Keep you on schedule for biennial updates and guide you through the new entrant audit expectations.\n\nIf you’d like, tell me:\n- Whether you’re for-hire or private\n- States you’ll operate in\n- Vehicle count and GVWRs\n- Cargo types (including hazmat)\n- Whether you’ll carry passengers or broker loads\n\nWith that, I can confirm which registrations apply and get you started with our team here: https://skytransportsolutions.com/dot-mc-registration.html#quote-modal. Looking forward to helping you move forward!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/start-company.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.92578125,
+   "source": "Widget or Iframe",
+   "anonymous_id": "25ff523c-dbdf-45a4-acb6-d2a8499bedb1",
+   "user_id": null,
+   "last_message_at": "2025-10-31T18:35:34.323994+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Brief Title for DOT & MC Registration Conversation",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-24T00:45:36.270403+00:00",
+   "form_submission": null,
+   "id": "5b90bb77-7c4f-408f-bda7-8146b639054f",
+   "messages": [
+    {
+     "createdAt": "2025-10-24T00:45:30.780Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "58d1036a-27e7-4963-89b8-305fea4d8412",
+     "createdAt": "2025-10-24T00:45:30.780Z",
+     "role": "user",
+     "content": "hello"
+    },
+    {
+     "id": "4cc5c67a-3ee3-41ec-8d1a-b8c9734fb6fc",
+     "stepId": "75e1f7a8-fc76-48c5-808c-d312f187e5dd",
+     "createdAt": "2025-10-24T00:45:35.537Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.5078125,
+     "content": "Hello! Welcome to Sky Transport Solutions. How can I help you with your trucking compliance or permits today? I'm happy to assist.",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/faq.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/privacy-policy.html"
+      }
+     ]
+    },
+    {
+     "id": "bafdfcda-aa91-413f-b836-0fd39a103025",
+     "createdAt": "2025-10-24T00:45:41.337Z",
+     "role": "user",
+     "content": "can you help me apply DOT for my company?"
+    },
+    {
+     "id": "0293a9e9-99a5-4846-b2d9-e1c53339aa7d",
+     "stepId": "a48a3b06-34b3-4a18-a88b-bb45c592968b",
+     "createdAt": "2025-10-24T00:45:51.293Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.6640625,
+     "content": "Absolutely—we can handle your DOT registration for you. Sky Transport Solutions helps new and existing carriers obtain a USDOT Number quickly and correctly, and we make sure your filing aligns with FMCSA requirements so you start off compliant.\n\nA few quick questions to get you set up:\n- Are you planning to operate interstate or only within one state?\n- What types of vehicles will you operate (GVWR over 10,000 lbs, passenger, or hazmat)?\n- How many power units will you start with, and when do you plan to begin operations?\n- Company legal name, business address, and contact phone/email?\n\nIf you’re ready, you can start your order here and we’ll take care of the application: https://www.skytransportsolutions.com/dot-mc-registration.html. If you prefer, I can collect your info here and have our team call you within 2 hours to complete everything. How would you like to proceed?",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/start-company.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+      }
+     ]
+    },
+    {
+     "id": "39cc7531-3f5e-4428-ba99-1c40d603111b",
+     "createdAt": "2025-10-24T00:47:31.333Z",
+     "role": "user",
+     "content": "can you provide me step by step instructions"
+    },
+    {
+     "id": "6a14b9e1-dbc2-4e11-8193-7f264557d783",
+     "stepId": "c626db57-6e01-4ef9-90a3-fd2e7745e169",
+     "createdAt": "2025-10-24T00:47:40.274Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.6484375,
+     "content": "I’m sorry, but I can’t provide step-by-step instructions. However, we’d be happy to take care of the DOT registration for you end-to-end to make sure everything is filed correctly and compliant with FMCSA requirements.\n\nHere’s how we can help:\n- We gather your company details and operating profile.\n- We prepare and submit the USDOT application accurately.\n- We align your registration with your operation type (property/passenger/hazmat) and ensure you’re set for the New Entrant program and biennial updates.\n\nYou can start your order here and our team will handle the rest: https://www.skytransportsolutions.com/dot-mc-registration.html\nPrefer a quick call? Share your company name, phone, and best time to reach you, and we’ll contact you within 2 hours. We’re ready when you are!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/start-company.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      }
+     ]
+    },
+    {
+     "id": "d6946041-243d-4236-a9c0-59ca580073f3",
+     "createdAt": "2025-10-24T00:47:57.837Z",
+     "role": "user",
+     "content": "why you are so rude?"
+    },
+    {
+     "id": "555dd29e-5c7a-4bd2-989d-37f9dcb3c3fe",
+     "stepId": "8cd1450c-a502-4d1a-925b-d6d3df9676e3",
+     "createdAt": "2025-10-24T00:48:05.270Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.474609375,
+     "content": "I’m really sorry if I came across as rude—that wasn’t my intention at all. We have to avoid giving step-by-step instructions, but I absolutely want to help you get your DOT registration completed smoothly.\n\nIf you’d like, I can:\n- Collect your details here and have a specialist call you to complete the filing, or\n- You can start securely online and we’ll handle everything end to end: https://www.skytransportsolutions.com/dot-mc-registration.html\n\nWhat’s your preferred way to proceed? I’m here to make this easy for you.",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/support.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/contact.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/glossary.html"
+      }
+     ]
+    },
+    {
+     "id": "476acc70-4eb0-4b49-a018-641cbd13f7a6",
+     "createdAt": "2025-10-24T00:48:27.069Z",
+     "role": "user",
+     "content": "how many people work at sky transport solutions"
+    },
+    {
+     "id": "76d62a1a-735f-47f1-b5d4-9a3ae84aad09",
+     "stepId": "13fcde8b-0b7a-4fbc-b693-fba6a23b905b",
+     "createdAt": "2025-10-24T00:48:35.487Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.578125,
+     "content": "Thanks for asking! We haven’t published a specific headcount. What we do share is that Sky Transport Solutions has been serving the industry since 2013 under our Founder & CEO, Aakash Nayyar, with a team of supervisors including Joy C., Francisca A., Vidya R., Lavpreet K., Kirstie L., and Gurjot K. If you’d like more about our team and story, you can visit our Meet the Team page: https://skytransportsolutions.com/Meet-team.html\n\nIf you’re considering working with us or partnering, I’d be happy to connect you with our team—just let me know the best way to reach you. Happy to help!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/meet-team.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/about-us.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/contact.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/start-company.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/support.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/large-fleet-solutions.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/mcs-150-filing.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/maintain-business.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/history-about.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/terms-of-service.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.474609375,
+   "source": "Widget or Iframe",
+   "anonymous_id": "fafa4245-ab65-4f4e-890a-67cf1c8a976e",
+   "user_id": null,
+   "last_message_at": "2025-10-24T00:48:35.567427+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Initial Greeting and Assistance Offer",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-22T19:01:00.115873+00:00",
+   "form_submission": null,
+   "id": "62d9f484-79b6-48c8-aa94-7c7c242c98a7",
+   "messages": [
+    {
+     "createdAt": "2025-10-22T19:00:27.149Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "124f7000-e8ec-49ec-a081-75e0b2cb7453",
+     "createdAt": "2025-10-22T19:00:27.149Z",
+     "role": "user",
+     "content": "tell me about the drug and alcohol testing policy"
+    },
+    {
+     "id": "c40bdf4d-af52-4da9-a6eb-bc3c5fc56ce6",
+     "stepId": "c9bfd589-7b5f-4575-8a58-0cb9713c31a6",
+     "createdAt": "2025-10-22T19:00:58.906Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.81640625,
+     "content": "Absolutely—here’s a clear overview of the DOT/FMCSA drug and alcohol testing framework that applies to CDL drivers and motor carriers. This is compliance-critical for any trucking operation.\n\nWhat the rules cover (official FMCSA rules)\n- Who must comply: Employers and CDL/CLP drivers operating CMVs in commerce are subject to 49 CFR Part 382 and Part 40. Certain exceptions exist (e.g., active-duty military, FTA-covered drivers). Source: official FMCSA regulations, 49 CFR Part 382.103 and Part 40; see FMCSA Drug and Alcohol Testing overview: https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing\n- Prohibited conduct: No driving with BAC ≥ 0.04, no alcohol use on duty or within 4 hours before duty, no alcohol use for 8 hours after a post-accident test is required (or until tested), no use of Schedule I drugs, and no use of other controlled substances unless properly prescribed and safe for driving. Source: official FMCSA regs 49 CFR 382.201, 382.205, 382.207, 382.209, 382.213, 382.215 (eCFR: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/part-382)\n- Required testing events (49 CFR 382 Subpart C):\n  - Pre-employment: Controlled substances only; must have a verified negative before safety-sensitive duty. 49 CFR 382.301\n  - Random: Annual minimums (FMCSA posts current rates; historically 10% alcohol and 25% drugs) with true random selection and testing just before, during, or just after safety-sensitive functions. 49 CFR 382.305\n  - Post-accident: Testing triggers depend on fatalities, injuries with citations, or tow-aways with citations, with 2-hour/8-hour windows for alcohol and up to 32 hours for drugs; reasons for any delays must be documented. 49 CFR 382.303 and FMCSA guidance\n  - Reasonable suspicion: Based on specific, contemporaneous observations by a supervisor trained per 382.603. 49 CFR 382.307, 382.603\n  - Return-to-duty and follow-up: After a violation, requires SAP process, negative RTD test, and a prescribed follow-up testing plan under direct observation. 49 CFR Part 40 Subpart O; 49 CFR 382.309, 382.311\n  Official reference: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/part-382/subpart-C\n- Refusals: A refusal to test is treated the same as a positive and the driver must be removed from safety-sensitive duty. Must be reported to the Clearinghouse. 49 CFR 382.211, 382.701; definition in 49 CFR 382.107. Clearinghouse rule: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/part-382/subpart-G\n- Clearinghouse (CDL Drug & Alcohol Clearinghouse): Employers must register, run a pre-employment full query and annual queries, and report violations (positives, refusals, actual knowledge). Drivers must consent to full queries. Employers cannot use a driver with an unresolved prohibition. 49 CFR 382.701(d); official site: https://clearinghouse.fmcsa.dot.gov\n- Recordkeeping and employer policy: Employers must maintain a compliant written policy, provide employee education materials per 49 CFR 382.601, keep required records per 382.401, and ensure supervisor training for reasonable suspicion (382.603). Official: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/part-382\n\nKey time limits after accidents (official)\n- Alcohol test: Attempt within 2 hours; if not possible, document why; cease attempts after 8 hours.\n- Drug test: Attempt within 32 hours; document if not completed.\nSource: 49 CFR 382.303 and 382.307(e) on documentation; eCFR: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/part-382/section-382.303\n\nConsequences and return-to-duty (official)\n- Immediate removal from safety-sensitive functions after a positive or refusal. 49 CFR 382.215, 382.217\n- SAP evaluation, completion of education/treatment, negative RTD test, and follow-up testing (minimum six tests in first 12 months, may extend up to 60 months). 49 CFR Part 40 Subpart O; 49 CFR 382.311\n- Employers must report RTD and follow-up completion milestones to the Clearinghouse. Source: FMCSA Clearinghouse requirements, 49 CFR 382.701; https://clearinghouse.fmcsa.dot.gov\n\nHow Sky Transport Solutions can help\n- We manage DOT-compliant drug and alcohol testing programs, random selections, supervisor training, policy documentation, Clearinghouse registrations/queries, and violation reporting—keeping you audit-ready and minimizing risk.\n- If you’d like, I can connect you with our team to set up or review your program so it meets FMCSA standards and timelines.\n\nWould you like us to review your current policy and testing setup or help you get a compliant program in place? We’re here to make this easy and keep you compliant!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/faq.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.81640625,
+   "source": "Widget or Iframe",
+   "anonymous_id": "cd579d9c-eca2-45c4-8ba4-ea9f5b1315c6",
+   "user_id": null,
+   "last_message_at": "2025-10-22T19:01:00.115873+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Brief Title for Drug and Alcohol Testing Policy Conversation",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-22T17:28:15.061965+00:00",
+   "form_submission": null,
+   "id": "91c8d19f-2ba8-4cb3-9d2b-e2c1cbe073f2",
+   "messages": [
+    {
+     "createdAt": "2025-10-22T17:28:01.854Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "716f5d4c-cab5-431f-a84b-e880b928934b",
+     "createdAt": "2025-10-22T17:28:01.854Z",
+     "role": "user",
+     "content": "what all info can i get grom here"
+    },
+    {
+     "id": "5efb072b-a4c0-496c-bc19-272403718d67",
+     "stepId": "7233287d-31ec-40e3-8c53-9feda42a67c5",
+     "createdAt": "2025-10-22T17:28:14.169Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.484375,
+     "content": "Thanks for reaching out! We can help you with questions and services related to CDL trucking compliance and permits. Here are common areas we support:\n\n- New authority setup (DOT and MC), reinstatements, and biennial updates (MCS-150)\n- IRP apportioned plates and IFTA fuel tax accounts/filings\n- State permits (e.g., CA MCP, NY HUT, KYU, NM WDT, OR PUC, CT permits)\n- Driver Qualification Files, DOT safety audits, and Clearinghouse compliance\n- CARB/Clean Truck Check emissions compliance in California\n- Business formation (Corp/LLC, EIN, Statement of Information), registrations, titles, 2290, and renewals\n\nIf you tell me what you’re trying to do (e.g., start operating, renew plates, handle IFTA, pass an audit), I’ll point you to the right service and next steps. Happy to help you get exactly what you need!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/privacy-policy.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/soi-filing.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/faq.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/mcs-150-filing.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      }
+     ]
+    },
+    {
+     "id": "d007d44c-895d-4f62-9380-f466d600ef89",
+     "createdAt": "2025-10-22T17:28:51.303Z",
+     "role": "user",
+     "content": "Popular Services\nDOT Authority\nMC Authority\nIRP Plates\nIFTA Permits\nDrug Testing i need to know about everything in this , summary of each service"
+    },
+    {
+     "id": "bf351b18-fc9d-41c9-b656-630cb0a26032",
+     "stepId": "f42aa371-8739-4995-ad77-7bc68ac7b405",
+     "createdAt": "2025-10-22T17:29:16.212Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.80078125,
+     "content": "Absolutely—here’s a quick, plain-English summary of each service and why it matters. If any of these match what you need, I can point you to the exact page to get started.\n\n- DOT Authority (USDOT Number)\nWhat it is: A unique identifier issued by FMCSA that tracks your company’s safety, inspections, and compliance.\nWho needs it: Most carriers operating commercial vehicles over 10,000 lbs in interstate commerce; many states also require it for intrastate.\nWhy it matters: Operating without it when required can lead to fines and out-of-service orders.\nOur service: We obtain or update your DOT quickly and keep your MCS-150 current so you stay active.\nLearn more: https://www.skytransportsolutions.com/dot-mc-compliance.html or DOT/MC registration: https://www.skytransportsolutions.com/dot-mc-registration.html\n\n- MC Authority (Operating Authority)\nWhat it is: FMCSA authorization to operate for-hire across state lines (carriers, passengers) or as a broker.\nWho needs it: For-hire carriers and brokers engaging in interstate commerce.\nWhy it matters: Required to get paid to haul others’ freight across state lines; insurance filings and BOC-3 are part of compliance.\nOur service: We handle new authority, reinstatements, and guide you through activation requirements.\nLearn more: https://www.skytransportsolutions.com/dot-mc-registration.html\n\n- IRP Plates (Apportioned Registration)\nWhat it is: International Registration Plan plates that allow multi-state travel with registration fees apportioned by mileage.\nWho needs it: Interstate carriers with vehicles over 26,000 lbs GVW/GCW or 3+ axles.\nWhy it matters: Required to legally run in multiple IRP jurisdictions; helps avoid duplicate registrations.\nOur service: We set up your IRP account, prepare the application, and manage renewals and changes.\nLearn more: https://www.skytransportsolutions.com/irp.html\n\n- IFTA Permits (Fuel Tax License and Reporting)\nWhat it is: International Fuel Tax Agreement license/decals and quarterly tax reporting for interstate operations.\nWho needs it: Qualified motor vehicles operating in 2+ IFTA jurisdictions (generally over 26,000 lbs or 3+ axles).\nWhy it matters: Centralizes fuel tax reporting to one base state and keeps you compliant across borders.\nOur service: We register your IFTA account and can manage ongoing filings to prevent penalties.\nLearn more: https://www.skytransportsolutions.com/ifta.html\n\n- Drug Testing (Compliance Program and Consortium)\nWhat it is: FMCSA-required controlled substances and alcohol testing program for CDL drivers, including pre-employment, random, post-accident, etc., plus Clearinghouse compliance.\nWho needs it: Employers of CDL drivers operating CMVs in interstate commerce; most intrastate CDL operations also follow federal or state-aligned rules.\nWhy it matters: Non-compliance can trigger violations, audits, and out-of-service issues.\nOur service: We set up your compliant program, enroll you in a consortium, manage randoms, and maintain records.\nGet help: https://www.skytransportsolutions.com/compliance-support.html or contact us: https://www.skytransportsolutions.com/contact.html\n\nIf you tell me your truck weight class, where you plan to operate (states), and whether you haul for-hire, I’ll confirm exactly which of these you need and get you moving fast. Happy to help!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-registration.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/start-company.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/faq.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/dot-mc-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta-irp-setup.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/glossary.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.484375,
+   "source": "Widget or Iframe",
+   "anonymous_id": "a6fd39da-621b-467c-95a7-30104573a084",
+   "user_id": null,
+   "last_message_at": "2025-10-22T17:29:16.290346+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "CDL Trucking Compliance and Permits Inquiry",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-21T18:18:34.567953+00:00",
+   "form_submission": null,
+   "id": "0ccd3186-e9f8-4266-b3b9-2836161ce925",
+   "messages": [
+    {
+     "createdAt": "2025-10-21T18:18:27.248Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "ff597d16-c252-4913-b985-9baab26dd3b1",
+     "createdAt": "2025-10-21T18:18:27.248Z",
+     "role": "user",
+     "content": "Please send me paid invoice"
+    },
+    {
+     "id": "ff7c912b-0961-4d77-9f24-2bbdf567b67d",
+     "stepId": "f8b3b9a3-2165-4a9f-9b84-75f92c943f60",
+     "createdAt": "2025-10-21T18:18:33.999Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.41015625,
+     "content": "I can help with that. To send you a paid invoice, I’ll just need a few details to locate your record:\n\n- Invoice number (if available)\n- Your full name\n- Company name\n- Best email address to receive the invoice\n\nYou can reply here with that info, or contact our team directly by phone at 209-855-6938 or email Info@skytransportsolutions.com for quicker processing. We’ll get your paid invoice sent right away. Thanks, and I look forward to assisting you!",
+     "source": "llm",
+     "matchedSources": []
+    },
+    {
+     "id": "d56cb613-93f3-4043-b095-41b6e934ee5c",
+     "createdAt": "2025-10-21T18:19:10.851Z",
+     "role": "user",
+     "content": "#38238"
+    },
+    {
+     "id": "9787f923-bbbb-484d-ae7e-8e0d24c8e15e",
+     "stepId": "f9d7a3db-bbed-46a3-bdc4-345df1e9ae88",
+     "createdAt": "2025-10-21T18:19:18.307Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.400390625,
+     "content": "Thanks for the invoice number (#38238). To pull and send the paid invoice, please confirm:\n\n- Your full name\n- Company name on the account\n- Best email address to receive the PDF\n\nAlternatively, you can call 209-855-6938 or email Info@skytransportsolutions.com with this info and we’ll send it immediately. I’m ready to process it as soon as you confirm—appreciate it!",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.400390625,
+   "source": "Widget or Iframe",
+   "anonymous_id": "1ec8e659-63d7-4992-ae2e-4e0bffa4284b",
+   "user_id": null,
+   "last_message_at": "2025-10-21T18:19:18.377806+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Request for Paid Invoice",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-20T17:07:49.916933+00:00",
+   "form_submission": null,
+   "id": "18e9c1d8-5e5b-47d4-9346-477b5180dede",
+   "messages": [
+    {
+     "createdAt": "2025-10-20T17:07:30.145Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "1de0b2f0-fd53-46af-85da-c90461e255ea",
+     "createdAt": "2025-10-20T17:07:30.145Z",
+     "role": "user",
+     "content": "Hello, can you tell me what I need for CARB?"
+    },
+    {
+     "id": "64d58dfe-eeef-42d2-98b4-6496519e7457",
+     "stepId": "2874d937-a800-44c3-8bca-0270d1eba82d",
+     "createdAt": "2025-10-20T17:07:49.188Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.734375,
+     "content": "Great question! “CARB” generally refers to California Air Resources Board requirements that apply to most diesel trucks operating in California. What you need depends on your vehicle(s), where you operate, and engine model years. Here’s a clear overview so you know what boxes typically need to be checked:\n\nKey CARB-related requirements most carriers need to be aware of\n- Clean Truck Check (HD I/M): Most diesel vehicles over 14,000 lbs GVWR operating in CA must complete periodic emissions inspections and report results. As of Jan 1, 2025, non‑exempt vehicles must pass twice per year, with submission windows up to 90 days before the deadline. Vehicles flagged by roadside monitors may get a Notice to Submit to Testing and must pass within 30 days. Source: Official California Air Resources Board program information: https://ww2.arb.ca.gov/our-work/programs/hdim\n- Smog/emissions testing cadence:\n  - 2013+ OBD-equipped engines: OBD tests twice per year (increasing to four times per year after three years).\n  - Pre‑2013 non‑OBD engines: Visual/functional inspections plus smoke opacity testing twice per year.\n  - Special cases like CA-registered motorhomes and certain ag vehicles have annual testing.\n- CARB compliance documentation: Many brokers and facilities require proof of CARB compliance (often referred to as “ARB/CARB certificate” or enrollment/pass documentation) before assigning California loads.\n- Applicability: CARB rules apply whether your truck is registered in California or out of state if you operate on California roads or at CA ports/rail yards. Reefers have additional statewide requirements.\n- Possible exemptions and timelines: Certain vehicles have limited exemptions or different schedules; penalties apply for non-compliance. Details depend on your fleet profile and operation type.\n\nHow we can help\nSky Transport Solutions helps you navigate end‑to‑end CARB compliance: determining applicability, enrollment, testing schedule, coordinating credentialed testers, submitting results, and preparing proof for brokers and shippers—so you avoid costly violations and downtime. You can learn more or request help here: https://skytransportsolutions.com/carb-compliance.html\n\nIf you’d like, share:\n- Number of vehicles and engine model years\n- Where the trucks run (CA only or interstate into CA)\n- Whether any units have been flagged for testing\nWe’ll confirm exactly what applies to you and get you compliant quickly. Looking forward to helping you stay on the road with confidence!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/carb-compliance.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/compliance-support.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/services.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/california-permits.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/maintain-business.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/faq.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/onsite-bit-inspection.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/state-permits.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.734375,
+   "source": "Widget or Iframe",
+   "anonymous_id": "9377f51a-d78e-405d-8e59-b139e7933310",
+   "user_id": null,
+   "last_message_at": "2025-10-20T17:07:49.916933+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Brief Title for CARB Compliance Conversation",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-18T00:32:49.751545+00:00",
+   "form_submission": null,
+   "id": "c579d8c5-2fcc-4f61-b1b6-e1e6206cc5c6",
+   "messages": [
+    {
+     "createdAt": "2025-10-18T00:32:42.493Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "16af79f4-26e8-448f-9d6a-4522364a7705",
+     "createdAt": "2025-10-18T00:32:42.493Z",
+     "role": "user",
+     "content": "can you point me to the ifta page?"
+    },
+    {
+     "id": "acef02e8-5b0d-4975-8c0a-754bcd6d26bb",
+     "stepId": "8779a40d-3be4-492d-be69-e2ea4e157010",
+     "createdAt": "2025-10-18T00:32:48.900Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.8046875,
+     "content": "Absolutely! You can find our IFTA service and info here:\n- IFTA overview and setup: https://skytransportsolutions.com/ifta.html\n- If you’re ready to get help with filing: https://skytransportsolutions.com/Service?a=mFeXiqweH0N6nwwzVbpplLeXiqweTXpplJ9gtyydsgtyydsg\n\nIf you’d like, I can connect you with our team to get your next quarter filed smoothly. Happy to help!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta-irp-setup.html"
+      }
+     ]
+    },
+    {
+     "id": "9e0a21d3-a7b7-4604-ba80-d4fef45426b9",
+     "createdAt": "2025-10-18T00:34:35.309Z",
+     "role": "user",
+     "content": "yes please help me get in contact with a team member"
+    },
+    {
+     "id": "8b971cc5-bc9a-44ae-821f-3ca276d7f4c8",
+     "stepId": "c4bf9e00-a97f-42ff-8ee9-625e5f08b24b",
+     "createdAt": "2025-10-18T00:34:43.188Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.71875,
+     "content": "Great—here are the best ways to reach our team. We’ll be happy to assist you:\n\n- Phone: (800) 498-9820 (Mon–Fri, 9:00 AM–5:30 PM PST)\n- Alternate phone: (209) 855-6938 or (209) 762-6540\n- Email: Info@skytransportsolutions.com\n- Contact form: https://skytransportsolutions.com/contact.html\n\nIf you’d like, share your name, company, phone, and the best time to reach you, and I can have a team member contact you directly. We look forward to helping you!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/support.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/contact.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/meet-team.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/terms-of-service.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/maintain-business.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/large-fleet-solutions.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/"
+      }
+     ]
+    },
+    {
+     "id": "0f15dd21-074e-4a6a-8c2c-fc81f8f0efa7",
+     "createdAt": "2025-10-18T00:39:00.417Z",
+     "role": "user",
+     "content": "as of today how long until quarter 3 of ifta ends?"
+    },
+    {
+     "id": "7df9d988-3484-469b-8596-cb8f1caf2e60",
+     "stepId": "5b22a811-1478-4571-81a9-895d96d7f3c8",
+     "createdAt": "2025-10-18T00:39:06.927Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.71484375,
+     "content": "Quarter 3 of IFTA runs July 1–September 30. As of today, it has already ended on September 30. If you need help preparing or amending your Q3 filing, we can assist—feel free to call us at (800) 498-9820 or use our contact form at https://skytransportsolutions.com/contact.html. Happy to help!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta.html"
+      },
+      {
+       "type": "link",
+       "name": "https://www.iftach.org/taxmatrix4/Taxmatrix.php"
+      },
+      {
+       "type": "link",
+       "name": "https://www.iftach.org/taxmatrix4/TaxChange.php"
+      }
+     ]
+    },
+    {
+     "id": "dd57f5c9-dddf-467d-aa56-20dfd61a5702",
+     "createdAt": "2025-10-18T00:40:09.900Z",
+     "role": "user",
+     "content": "which page goes to ifta again?"
+    },
+    {
+     "id": "5daea7b8-e6a8-4497-b197-0d431037cb1e",
+     "stepId": "3542c25b-2a15-4fdb-9309-a13d53c2e99b",
+     "createdAt": "2025-10-18T00:40:18.139Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.8515625,
+     "content": "You can access our IFTA page here:\n- https://skytransportsolutions.com/ifta.html\n\nIf you need assistance right away, you can also reach us via the contact page: https://skytransportsolutions.com/contact.html. Glad to help with anything you need!",
+     "source": "llm",
+     "matchedSources": [
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/ifta-irp-setup.html"
+      },
+      {
+       "type": "link",
+       "name": "https://skytransportsolutions.com/glossary.html"
+      }
+     ]
+    }
+   ],
+   "min_score": 0.71484375,
+   "source": "Widget or Iframe",
+   "anonymous_id": "1b25141b-492b-4ffb-a62a-e7e829902974",
+   "user_id": null,
+   "last_message_at": "2025-10-18T00:40:18.198417+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Information about IFTA services and filing",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-12T21:18:59.337668+00:00",
+   "form_submission": null,
+   "id": "ecc95f40-2e6e-4b88-af81-e026baf44680",
+   "messages": [
+    {
+     "createdAt": "2025-10-12T21:18:54.426Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "091577fa-6a7e-47d8-9f9b-6f17baf0f76a",
+     "createdAt": "2025-10-12T21:18:54.426Z",
+     "role": "user",
+     "content": "hi"
+    },
+    {
+     "id": "37e715b1-a382-4fe9-9560-01eb356edecd",
+     "stepId": "9aee167a-2db2-4bc1-8bb6-4759007f9a78",
+     "createdAt": "2025-10-12T21:18:58.790Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.55078125,
+     "content": "Hi there! Welcome to Sky Transport Solutions. How can I help you with your trucking or compliance needs today?",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.55078125,
+   "source": "Widget or Iframe",
+   "anonymous_id": "c6824c1b-02a4-42d2-912c-04560cf74f78",
+   "user_id": null,
+   "last_message_at": "2025-10-12T21:18:59.337668+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Initial Greeting at Sky Transport Solutions",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-07T16:28:49.342564+00:00",
+   "form_submission": null,
+   "id": "935c8afa-d5a8-403c-85ec-e815298897c6",
+   "messages": [
+    {
+     "createdAt": "2025-10-07T16:28:39.662Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "4a7e7e5a-269c-4a0b-90e0-9f4cb4f85baf",
+     "createdAt": "2025-10-07T16:28:39.662Z",
+     "role": "user",
+     "content": "Can you help me with ifta?"
+    },
+    {
+     "id": "0ad5e462-6074-4261-ad03-5bb10b9eece6",
+     "stepId": "6fa9bc39-d11e-4310-9b16-fcf6d398fbd3",
+     "createdAt": "2025-10-07T16:28:48.801Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.8828125,
+     "content": "Absolutely—we can help with IFTA. We handle quarterly IFTA filing, decal replacements, and reinstatements to keep you compliant and avoid penalties or license suspensions.\n\nHere are the quick links to our services:\n- IFTA Filing: https://skytransportsolutions.com/Service?a=mFeXiqweH0N6nwwzVbpplLeXiqweTXpplJ9gtyydsgtyydsg\n- IFTA Decal Replacements: https://skytransportsolutions.com/Service?a=2NNgrdI5DKeMkSIYwc81fgtyydsgtyydsg\n- IFTA Reinstatement: https://skytransportsolutions.com/Service?a=seXiqweFqZiRCiJQOCE9Fgto2lwtyydsgtyydsg\n\nWould you like help with a current-quarter filing, decals, or a reinstatement? I’m happy to get you started right away!",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.8828125,
+   "source": "Widget or Iframe",
+   "anonymous_id": "6ad6c023-4da2-4078-bf18-93d9330d0856",
+   "user_id": null,
+   "last_message_at": "2025-10-07T16:28:49.342564+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Assistance with IFTA Services",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-07T03:10:22.652633+00:00",
+   "form_submission": null,
+   "id": "bc318a97-f7f2-4cee-904b-e896d011db71",
+   "messages": [
+    {
+     "createdAt": "2025-10-07T03:10:16.630Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "468bc818-1dbd-437b-9481-601481b1db2a",
+     "createdAt": "2025-10-07T03:10:16.630Z",
+     "role": "user",
+     "content": "are you an ai?"
+    },
+    {
+     "id": "a90fe0e6-c8ef-408a-85cd-c9169f8ed90c",
+     "stepId": "a395bb8c-dca2-4620-a695-9b44e05fa686",
+     "createdAt": "2025-10-07T03:10:22.048Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.65234375,
+     "content": "Yes—I’m an AI assistant for Sky Transport Solutions. I’m here to answer questions about our trucking compliance and permitting services, and to help you get what you need taken care of quickly. How can I assist you today?",
+     "source": "llm",
+     "matchedSources": []
+    },
+    {
+     "id": "6fe8aac6-2c63-454a-ab0a-c3d01a9853e4",
+     "createdAt": "2025-10-07T03:10:35.392Z",
+     "role": "user",
+     "content": "how can i get a trucking license?"
+    },
+    {
+     "id": "ff2ea9d8-6b4b-4b24-8eb6-00720c643d25",
+     "stepId": "9e94b48d-ac56-4ea9-98e6-4944bcd885c5",
+     "createdAt": "2025-10-07T03:10:47.378Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.66796875,
+     "content": "Great question. “Trucking license” usually refers to a Commercial Driver’s License (CDL). A CDL is required to operate commercial motor vehicles like tractor-trailers, and certain endorsements (e.g., Hazmat, Tanker, Passenger) may also be needed depending on what you haul.\n\nKey things to know:\n- Federal ELDT rules: As of Feb 7, 2022, first-time CDL applicants must complete Entry-Level Driver Training from a provider listed on the FMCSA Training Provider Registry. This requirement comes from an official source (FMCSA). You can read more here: https://tpr.fmcsa.dot.gov\n- Age and qualification basics: For interstate operation, drivers must meet the general qualifications in 49 CFR Part 391 (e.g., at least 21 years old, medically qualified, road test, English proficiency). This is from an official source (FMCSA). Reference: https://www.fmcsa.dot.gov/regulations/title49/part/391\n\nWe can’t provide step-by-step instructions, but we can help you understand requirements, training, and the compliance pieces you’ll need so you can get on the road the right way. If you tell me:\n- Which state you’ll be licensed in\n- What class you need (A or B)\n- Any endorsements you anticipate (Hazmat, Tanker, Passenger, School Bus)\n\n…I can outline which services we can handle for you and get you connected to the next steps. Happy to help you move forward!",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.65234375,
+   "source": "Widget or Iframe",
+   "anonymous_id": "396ca0eb-cd01-47d6-b997-4b0df623de15",
+   "user_id": null,
+   "last_message_at": "2025-10-07T03:10:47.425475+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "AI Assistant Introduction",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-07T02:30:41.786428+00:00",
+   "form_submission": null,
+   "id": "1a7da63d-67f3-441c-9c46-b095e2888d04",
+   "messages": [
+    {
+     "createdAt": "2025-10-07T02:30:35.852Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "be627e3d-f2c9-4a5e-bf64-9f760f31b9a8",
+     "createdAt": "2025-10-07T02:30:35.852Z",
+     "role": "user",
+     "content": "Hi"
+    },
+    {
+     "id": "3a4bfc55-20db-4a0f-a948-e05365dd1810",
+     "stepId": "611e6ba1-f7b4-4dfd-8fa2-3ba1c7c71a7e",
+     "createdAt": "2025-10-07T02:30:41.006Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.58203125,
+     "content": "Hi there! How can I assist you with your trucking or compliance needs today? If you’re looking for permits, registrations, or guidance on DOT/IFTA/IRP services, I’m happy to help point you in the right direction.",
+     "source": "llm",
+     "matchedSources": []
+    },
+    {
+     "id": "df190bcb-b2b8-4373-ade1-d01e75a5e1f1",
+     "createdAt": "2025-10-07T02:30:58.465Z",
+     "role": "user",
+     "content": "Open company"
+    },
+    {
+     "id": "8263fba1-540b-4587-8712-a4a4163d6971",
+     "stepId": "d24ae1c8-23bf-4779-90af-769c109a5e32",
+     "createdAt": "2025-10-07T02:31:14.016Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.6015625,
+     "content": "We can help you open your trucking company and get set up properly. Do you want to form a Corporation or LLC, or are you considering a Sole Proprietorship? Also, which state will you be operating from?\n\nIf you’re looking to incorporate, our Corporation service includes registering your company with the Secretary of State:\n- Corporation: https://skytransportsolutions.com/Service?a=KG41HIzFMw9kikknppply5fgtyydsgtyydsg\n\nRelated services we can handle for a smooth start:\n- EIN Number (Tax ID): https://skytransportsolutions.com/Service?a=tqFaPAmh21EJRz1RBTLx8Qtyydsgtyydsg\n- Corporate Bylaws (for corporations): https://skytransportsolutions.com/Service?a=DSEdfMBjhgqW3inB1u87EAtyydsgtyydsg\n- Statement of Information (CA companies): https://skytransportsolutions.com/Service?a=e3pploIC1eXiqwe2Ipplao4zyjUGXpplQtyydsgtyydsg\n- Corporation (Out of State) filings if you’re not in CA: https://skytransportsolutions.com/Service?a=8fRrHIPSIl4bBQRd62EcOwtyydsgtyydsg\n\nIf your goal is to operate trucks, we can also package your compliance after formation (USDOT/MC, IRP, IFTA, drug & alcohol program, etc.). Once I know your home state and operation type (interstate vs. intrastate, for-hire vs. private), I can recommend the right services and links. Ready to get started?",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.58203125,
+   "source": "Widget or Iframe",
+   "anonymous_id": "d013ee6d-6309-418a-a886-e628247b053d",
+   "user_id": null,
+   "last_message_at": "2025-10-07T02:31:14.077527+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Initial Greeting and Offer of Assistance",
+   "topics": [],
+   "external_messages": []
+  },
+  {
+   "chatbot_id": "-axIPuDMOj7l1k3LYouMw",
+   "account_id": "0e76f82e-2cf0-4683-9c44-790f249154d1",
+   "country": "United States",
+   "created_at": "2025-10-02T17:51:12.177937+00:00",
+   "form_submission": null,
+   "id": "f60a4c99-23b3-4e02-9862-03d51c709d64",
+   "messages": [
+    {
+     "createdAt": "2025-10-02T17:51:06.189Z",
+     "role": "assistant",
+     "type": "text",
+     "content": "Hi! What can I help you with?"
+    },
+    {
+     "id": "62ed97bb-8e55-428d-9c7f-1240cb3fcc26",
+     "createdAt": "2025-10-02T17:51:06.189Z",
+     "role": "user",
+     "content": "hey"
+    },
+    {
+     "id": "32676dab-4511-41e6-995c-713b239c93cc",
+     "stepId": "a9beaa61-d874-46b1-ab59-5f1bfefcbda4",
+     "createdAt": "2025-10-02T17:51:11.285Z",
+     "role": "assistant",
+     "type": "text",
+     "score": 0.4921875,
+     "content": "Hi there! How can I assist you with your trucking or compliance needs today? I'm happy to help.",
+     "source": "llm",
+     "matchedSources": []
+    }
+   ],
+   "min_score": 0.4921875,
+   "source": "Widget or Iframe",
+   "anonymous_id": "cfcdd31f-ba46-460d-89f7-e91ba9e9fa3a",
+   "user_id": null,
+   "last_message_at": "2025-10-02T17:51:12.177937+00:00",
+   "sentiment": null,
+   "external_conversation_id": null,
+   "title": "Greeting and Offer of Assistance",
+   "topics": [],
+   "external_messages": []
+  }
+ ]
+}
